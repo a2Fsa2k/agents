@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ipo-scout"
+version = "0.1.0"
+description = "AI-powered IPO monitoring agent"
+requires-python = ">=3.10"
+dependencies = [
+    "requests",
+    "beautifulsoup4",
+    "playwright",
+    "feedparser",
+    "sendgrid",
+    "tomli",
+    "google-genai",
+    "python-Levenshtein",
+]
+
+[tool.setuptools.packages.find]
+include = ["ipo_scout*"]
